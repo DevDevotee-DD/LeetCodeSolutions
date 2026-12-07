@@ -4,7 +4,7 @@
 // Language   : C++
 // Solution   : #2
 // Runtime    : 0 ms (Beats 100%)
-// Memory     : 12.4 MB (Beats 74%)
+// Memory     : 12.5 MB (Beats 74%)
 // Link       : https://leetcode.com/problems/running-sum-of-1d-array/
 // ==========================================================
 
