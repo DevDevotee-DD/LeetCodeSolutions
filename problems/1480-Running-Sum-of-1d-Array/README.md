@@ -2,7 +2,7 @@
 
 # 1480. Running Sum of 1d Array
 
-![Difficulty](https://img.shields.io/badge/DIFFICULTY-Easy-00b8a3?style=for-the-badge&labelColor=1a1a2e)  ![Language](https://img.shields.io/badge/LANGUAGE-C%2B%2B-6c5ce7?style=for-the-badge&labelColor=1a1a2e)  ![Solutions](https://img.shields.io/badge/SOLUTIONS-1-6c5ce7?style=for-the-badge&labelColor=1a1a2e)  ![Date](https://img.shields.io/badge/DATE-2026--12--07-605d5d?style=for-the-badge&labelColor=1a1a2e)
+![Difficulty](https://img.shields.io/badge/DIFFICULTY-Easy-00b8a3?style=for-the-badge&labelColor=1a1a2e)  ![Language](https://img.shields.io/badge/LANGUAGE-C%2B%2B-6c5ce7?style=for-the-badge&labelColor=1a1a2e)  ![Solutions](https://img.shields.io/badge/SOLUTIONS-2-6c5ce7?style=for-the-badge&labelColor=1a1a2e)  ![Date](https://img.shields.io/badge/DATE-2026--12--07-605d5d?style=for-the-badge&labelColor=1a1a2e)
 
 [![View on LeetCode](https://img.shields.io/badge/View%20on-LeetCode-ffa116?style=flat-square&logo=leetcode&logoColor=ffa116)](https://leetcode.com/problems/running-sum-of-1d-array/)
 
@@ -15,7 +15,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="panel-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="panel-light.svg">
-  <img alt="Topics: Array, Prefix Sum — best runtime 1 ms (Beats 17%), best memory 12.7 MB (Beats 10%)" src="panel-dark.svg">
+  <img alt="Topics: Array, Prefix Sum — best runtime 0 ms (Beats 100%), best memory 12.4 MB (Beats 74%)" src="panel-dark.svg">
 </picture>
 
 </div>
@@ -26,9 +26,9 @@
 
 | | |
 |:--|:--|
-| **Attempts** | 7 before accepted |
-| **Time to solve** | 1 h 32 min |
-| **Verdicts** | 🔧 Compile Error → 🔧 Compile Error → ❌ Wrong Answer → ❌ Wrong Answer → ✅ Accepted → ✅ Accepted → ✅ Accepted |
+| **Attempts** | 5 before accepted |
+| **Time to solve** | 14 min |
+| **Verdicts** | 🔧 Compile Error → 🔧 Compile Error → ❌ Wrong Answer → ❌ Wrong Answer → ✅ Accepted |
 
 ---
 
@@ -38,11 +38,12 @@ _No notes yet._
 
 ---
 
-### SOLUTIONS (1)
+### SOLUTIONS (2)
 
 | # | File | Language | Date |
 |:-:|------|:--------:|:----:|
-| 1 | [sol1.cpp](./sol1.cpp) | `C++` | 2026-12-07 ← **latest** |
+| 1 | [sol1.cpp](./sol1.cpp) | `C++` | 2026-12-07 |
+| 2 | [sol2.cpp](./sol2.cpp) | `C++` | 2026-12-07 ← **latest** |
 
 ---
 
