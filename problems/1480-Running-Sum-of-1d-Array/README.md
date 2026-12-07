@@ -15,20 +15,18 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="panel-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="panel-light.svg">
-  <img alt="Topics: Array, Prefix Sum — best runtime 0 ms (Beats 100%), best memory 12.4 MB (Beats 74%)" src="panel-dark.svg">
+  <img alt="Topics: Array, Prefix Sum — best runtime 0 ms (Beats 100%), best memory 12.5 MB (Beats 74%)" src="panel-dark.svg">
 </picture>
 
 </div>
-
-> **New personal best** — Runtime improved on this submission.
 
 ### HOW IT WENT
 
 | | |
 |:--|:--|
-| **Attempts** | 5 before accepted |
-| **Time to solve** | 14 min |
-| **Verdicts** | 🔧 Compile Error → 🔧 Compile Error → ❌ Wrong Answer → ❌ Wrong Answer → ✅ Accepted |
+| **Attempts** | 6 before accepted |
+| **Time to solve** | 28 min |
+| **Verdicts** | 🔧 Compile Error → 🔧 Compile Error → ❌ Wrong Answer → ❌ Wrong Answer → ✅ Accepted → ✅ Accepted |
 
 ---
 
