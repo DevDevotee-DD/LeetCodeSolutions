@@ -1,9 +1,9 @@
 {
   "v": 1,
-  "updatedAt": 1796672683910,
+  "updatedAt": 1796672937301,
   "devices": {
     "e26838f2-5716-486c-abba-0b70e6dd6dee": {
-      "lastSeen": 1796672683500
+      "lastSeen": 1796672936831
     }
   },
   "problems": {
@@ -17,7 +17,7 @@
       "number": 26,
       "solutionCount": 1,
       "title": "Remove Duplicates from Sorted Array",
-      "at": 1796672683500
+      "at": 1796672936831
     },
     "88": {
       "attempts": 1,
@@ -37,7 +37,7 @@
         "Sorting"
       ],
       "title": "Merge Sorted Array",
-      "at": 1796672683500
+      "at": 1796672936831
     },
     "283": {
       "attempts": 1,
@@ -56,7 +56,7 @@
         "Two Pointers"
       ],
       "title": "Move Zeroes",
-      "at": 1796672683500
+      "at": 1796672936831
     },
     "1480": {
       "attempts": 5,
@@ -75,7 +75,26 @@
         "Prefix Sum"
       ],
       "title": "Running Sum of 1d Array",
-      "at": 1796672683500
+      "at": 1796672936831
+    },
+    "1672": {
+      "attempts": 1,
+      "bestMemory": "11.4 MB (Beats 18%)",
+      "bestRuntime": "0 ms (Beats 100%)",
+      "date": "2026-12-07",
+      "difficulty": "Easy",
+      "firstSolvedOn": "2026-12-07",
+      "folderName": "1672-Richest-Customer-Wealth",
+      "language": "C++",
+      "number": 1672,
+      "slug": "richest-customer-wealth",
+      "solutionCount": 1,
+      "tags": [
+        "Array",
+        "Matrix"
+      ],
+      "title": "Richest Customer Wealth",
+      "at": 1796672936831
     },
     "2149": {
       "attempts": 3,
@@ -95,7 +114,7 @@
         "Simulation"
       ],
       "title": "Rearrange Array Elements by Sign",
-      "at": 1796672683500
+      "at": 1796672936831
     },
     "3870": {
       "bestMemory": "8.6 MB (Beats 51%)",
@@ -107,7 +126,7 @@
       "number": 3870,
       "solutionCount": 1,
       "title": "Count Commas in Range",
-      "at": 1796672683500
+      "at": 1796672936831
     },
     "3871": {
       "attempts": 11,
@@ -125,7 +144,7 @@
         "Math"
       ],
       "title": "Count Commas in Range II",
-      "at": 1796672683500
+      "at": 1796672936831
     }
   },
   "achievements": {
@@ -145,7 +164,7 @@
   ],
   "bests": {
     "longestStreak": 3,
-    "pushes": 11
+    "pushes": 12
   },
   "identity": {
     "installId": "02090ad3-f5c2-48e8-9d92-f1a4fd7717b1",
