@@ -1,9 +1,9 @@
 {
   "v": 1,
-  "updatedAt": 1796672939958,
+  "updatedAt": 1796673080867,
   "devices": {
     "e26838f2-5716-486c-abba-0b70e6dd6dee": {
-      "lastSeen": 1796672936834
+      "lastSeen": 1796673080407
     }
   },
   "problems": {
@@ -17,7 +17,7 @@
       "number": 26,
       "solutionCount": 1,
       "title": "Remove Duplicates from Sorted Array",
-      "at": 1796672936834
+      "at": 1796673080407
     },
     "88": {
       "attempts": 1,
@@ -37,7 +37,7 @@
         "Sorting"
       ],
       "title": "Merge Sorted Array",
-      "at": 1796672936834
+      "at": 1796673080407
     },
     "283": {
       "attempts": 1,
@@ -56,7 +56,7 @@
         "Two Pointers"
       ],
       "title": "Move Zeroes",
-      "at": 1796672936834
+      "at": 1796673080407
     },
     "1480": {
       "attempts": 5,
@@ -75,7 +75,7 @@
         "Prefix Sum"
       ],
       "title": "Running Sum of 1d Array",
-      "at": 1796672936834
+      "at": 1796673080407
     },
     "1672": {
       "attempts": 1,
@@ -94,7 +94,7 @@
         "Matrix"
       ],
       "title": "Richest Customer Wealth",
-      "at": 1796672936834
+      "at": 1796673080407
     },
     "2149": {
       "attempts": 3,
@@ -114,7 +114,7 @@
         "Simulation"
       ],
       "title": "Rearrange Array Elements by Sign",
-      "at": 1796672936834
+      "at": 1796673080407
     },
     "3870": {
       "bestMemory": "8.6 MB (Beats 51%)",
@@ -126,7 +126,7 @@
       "number": 3870,
       "solutionCount": 1,
       "title": "Count Commas in Range",
-      "at": 1796672936834
+      "at": 1796673080407
     },
     "3871": {
       "attempts": 11,
@@ -144,7 +144,7 @@
         "Math"
       ],
       "title": "Count Commas in Range II",
-      "at": 1796672936834
+      "at": 1796673080407
     }
   },
   "achievements": {
